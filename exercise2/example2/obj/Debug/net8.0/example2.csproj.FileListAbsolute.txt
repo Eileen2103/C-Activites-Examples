@@ -1,0 +1,14 @@
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\bin\Debug\net8.0\example2.exe
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\bin\Debug\net8.0\example2.deps.json
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\bin\Debug\net8.0\example2.runtimeconfig.json
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\bin\Debug\net8.0\example2.dll
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\bin\Debug\net8.0\example2.pdb
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.AssemblyInfoInputs.cache
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.AssemblyInfo.cs
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.csproj.CoreCompileInputs.cache
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.dll
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\refint\example2.dll
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.pdb
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\example2.genruntimeconfig.cache
+C:\Users\aylin\Desktop\programlama\exercises\exercise2\example2\obj\Debug\net8.0\ref\example2.dll
